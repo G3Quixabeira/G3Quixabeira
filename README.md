@@ -1,6 +1,6 @@
 # 👨‍💻 Gleisson Silva
 
-Backend Developer | Java | Spring Boot | Arquitetura de Sistemas
+Backend Developer | Java | Spring Boot | Arquitetura de Sistemas | Angular
 
 ---
 
@@ -10,7 +10,7 @@ Desenvolvedor backend com mais de 10 anos de experiência em desenvolvimento de 
 
 Ao longo da minha carreira, atuei em projetos de grande porte, incluindo sistemas governamentais e plataformas de e-commerce, com foco em performance, escalabilidade e qualidade de código.
 
-Atualmente, estou focado na evolução para arquiteturas modernas, aprofundando conhecimentos em microsserviços, mensageria e cloud.
+Atualmente, estou focado na evolução para arquiteturas modernas, sempre buscando aprofundar conhecimentos.
 
 ---
 
@@ -30,7 +30,7 @@ Atualmente, estou focado na evolução para arquiteturas modernas, aprofundando 
 
 ### Backend
 
-* Java (8, 11)
+* Java (8, 11, 17)
 * Spring Boot
 * JPA / Hibernate
 
@@ -47,7 +47,7 @@ Atualmente, estou focado na evolução para arquiteturas modernas, aprofundando 
 
 ### DevOps & Ferramentas
 
-* Docker (em evolução)
+* Docker
 * Git
 * Postman
 * Gradle / Maven
@@ -60,9 +60,7 @@ Atualmente, estou focado na evolução para arquiteturas modernas, aprofundando 
 
 ---
 
-## ☁️ Cloud & Arquitetura (em evolução)
-
-Atualmente aprofundando conhecimentos em:
+## ☁️ Cloud & Arquitetura 
 
 * Microsserviços
 * Arquitetura orientada a eventos
@@ -101,19 +99,6 @@ Desenvolvimento e manutenção de aplicações web utilizando PHP, com foco em s
 
 ---
 
-## 🧪 Projetos em destaque
-
-🚧 Em construção...
-
-Atualmente desenvolvendo projetos com foco em:
-
-* APIs REST com Spring Boot
-* Integração com mensageria (Kafka)
-* Uso de Redis para cache
-* Arquitetura de microsserviços
-* CI/CD e deploy em cloud
-
----
 
 ## 📈 Objetivo
 
