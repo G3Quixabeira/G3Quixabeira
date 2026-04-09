@@ -1,134 +1,143 @@
 # 👨‍💻 Gleisson Silva
 
-🚀 Backend Engineer | Java | Spring Boot | Microservices
-
-Desenvolvedor backend com foco em construção de APIs escaláveis, resilientes e orientadas a eventos. Experiência com arquitetura de microserviços, integração com mensageria e aplicação de boas práticas de engenharia de software.
+Backend Developer | Java | Spring Boot | Arquitetura de Sistemas
 
 ---
 
-## 🧠 Sobre mim
+## 🚀 Sobre mim
 
-Atuo no desenvolvimento de sistemas distribuídos utilizando Java e ecossistema Spring, aplicando conceitos como:
+Desenvolvedor backend com mais de 10 anos de experiência em desenvolvimento de sistemas corporativos, com forte atuação em construção de APIs REST, integrações entre sistemas e evolução de aplicações legadas.
 
-* Arquitetura de microserviços
-* Comunicação assíncrona com mensageria (Kafka)
-* Resiliência (Circuit Breaker, Retry, Rate Limit)
-* Boas práticas (Clean Code, SOLID, TDD)
-* Integração contínua e entrega contínua (CI/CD)
+Ao longo da minha carreira, atuei em projetos de grande porte, incluindo sistemas governamentais e plataformas de e-commerce, com foco em performance, escalabilidade e qualidade de código.
 
-Tenho forte preocupação com **performance, observabilidade e escalabilidade**, buscando sempre soluções próximas do mundo real de produção.
+Atualmente, estou focado na evolução para arquiteturas modernas, aprofundando conhecimentos em microsserviços, mensageria e cloud.
 
 ---
 
-## 🚀 Stack Principal
+## 🧠 Principais competências
 
-* **Linguagem:** Java 8+
-* **Framework:** Spring Boot, Spring Cloud
-* **Mensageria:** Apache Kafka
-* **Banco de Dados:** PostgreSQL
-* **Containerização:** Docker / Docker Compose
-* **Cloud:** AWS/Azure (conceitos e deploy)
-* **CI/CD:** GitHub Actions
-* **Testes:** JUnit, Mockito
-* **Observabilidade:** Logs estruturados, métricas e monitoramento
+* Desenvolvimento de APIs REST com Spring Boot
+* Arquitetura backend (camadas, desacoplamento, boas práticas)
+* Integração entre sistemas (REST, bancos de dados)
+* Modelagem e acesso a dados (JPA, SQL)
+* Performance e otimização (cache, busca)
+* Testes automatizados (TDD, testes unitários e integração)
+* Versionamento com Git e fluxo de desenvolvimento
 
 ---
 
-## 🧩 Principais Competências
+## ⚙️ Tecnologias e Ferramentas
 
-* ✔️ Desenvolvimento de APIs REST robustas
-* ✔️ Arquitetura de microserviços
-* ✔️ Integração entre sistemas distribuídos
-* ✔️ Implementação de padrões de resiliência
-* ✔️ Tratamento de concorrência e idempotência
-* ✔️ Modelagem de dados e performance de queries
-* ✔️ Boas práticas de versionamento e organização de código
+### Backend
 
----
+* Java (8, 11)
+* Spring Boot
+* JPA / Hibernate
 
-## 📂 Projetos em Destaque
+### Banco de Dados
 
-### 🔹 API REST com boas práticas
+* MySQL
+* SQL Server
+* H2
 
-Projeto base com arquitetura bem definida:
+### Performance & Busca
 
-* DTO + Mapper
-* Validação com Bean Validation
-* Exception Handler global
-* Paginação
-* Testes unitários
-* Documentação com Swagger
-* Docker para ambiente isolado
+* Redis
+* Elasticsearch
 
-👉 Em breve link
+### DevOps & Ferramentas
 
----
+* Docker (em evolução)
+* Git
+* Postman
+* Gradle / Maven
 
-### 🔹 API Resiliente
+### Qualidade de Software
 
-Simulação de integração com serviços externos instáveis:
-
-* Circuit Breaker (Resilience4j)
-* Retry automático
-* Timeout
-* Rate Limiting
-
-👉 Em breve link
+* JUnit
+* Mockito
+* TDD / BDD
 
 ---
 
-### 🔹 Arquitetura de Microserviços
+## ☁️ Cloud & Arquitetura (em evolução)
 
-Sistema distribuído com múltiplos serviços:
+Atualmente aprofundando conhecimentos em:
 
-* Comunicação assíncrona com Kafka
-* Implementação de Saga Pattern
-* Garantia de idempotência
-* Separação por domínio (Order, Payment, Notification)
-
-👉 Em breve link
-
----
-
-### 🔹 Pipeline CI/CD + Cloud
-
-Demonstração de fluxo de entrega contínua:
-
-* Build automatizado
-* Execução de testes
-* Deploy com Docker
-* Simulação de ambiente em nuvem (AWS)
-
-👉 Em breve link
+* Microsserviços
+* Arquitetura orientada a eventos
+* Mensageria (Kafka)
+* CI/CD
+* Deploy em nuvem
 
 ---
 
-## 🧠 Conceitos que aplico no dia a dia
+## 💼 Experiência Profissional
 
-* Clean Architecture
-* Domain-Driven Design (DDD)
-* Padrão Saga
-* Idempotência em sistemas distribuídos
-* Observabilidade (APM, logs e métricas)
-* Resolução de problemas de performance (ex: N+1, tuning de queries)
+### Programador Backend | Omnilogic
+
+Atuação no desenvolvimento de APIs e manutenção de sistemas corporativos utilizando Spring Boot, com foco em regras de negócio, integrações e performance.
+
+---
+
+### Programador Backend | IT Happens
+
+Experiência em projetos de e-commerce com Magento 2, atuando principalmente no backend, com integrações e manutenção de sistemas.
+
+Tecnologias:
+Java, PHP, MySQL, Redis, Elasticsearch
+
+---
+
+### Desenvolvedor | SEFAZ-MA
+
+Atuação no desenvolvimento e manutenção de sistemas governamentais, com foco em banco de dados e aplicações corporativas.
+
+---
+
+### Analista Desenvolvedor | FAPEMA
+
+Desenvolvimento e manutenção de aplicações web utilizando PHP, com foco em sistemas institucionais.
+
+---
+
+## 🧪 Projetos em destaque
+
+🚧 Em construção...
+
+Atualmente desenvolvendo projetos com foco em:
+
+* APIs REST com Spring Boot
+* Integração com mensageria (Kafka)
+* Uso de Redis para cache
+* Arquitetura de microsserviços
+* CI/CD e deploy em cloud
 
 ---
 
 ## 📈 Objetivo
 
-Atuar em projetos desafiadores que envolvam **alta escala, arquitetura distribuída e boas práticas de engenharia**, contribuindo com soluções robustas e sustentáveis.
+Evoluir como engenheiro de software backend, com foco em:
+
+* Sistemas distribuídos
+* Arquitetura escalável
+* Cloud computing
+* Boas práticas de engenharia de software
 
 ---
 
 ## 📫 Contato
 
-* 💼 LinkedIn: (adicione aqui)
-* 📧 Email: (adicione aqui)
+* LinkedIn: (https://www.linkedin.com/in/gleisson-quixabeira/)
+* Email: (gleissontr@gmail.com)
 
 ---
 
-## ⚡ Frase que guia meu trabalho
+## ⚡ Diferenciais
 
-> "Código que funciona é o mínimo. Código escalável, resiliente e bem estruturado é o objetivo."
+* Experiência sólida em sistemas reais de produção
+* Forte base em backend e banco de dados
+* Evolução contínua para arquitetura moderna
+* Capacidade de trabalhar com sistemas legados e modernização
 
 ---
